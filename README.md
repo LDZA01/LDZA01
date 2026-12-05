@@ -2,7 +2,7 @@
   <img src="./assets/Hand%20Wave.gif" width="40" alt="Waving hand" />
 </p>
 
-<h1 align="center">Hey there! I’m Naphat 👋</h1>
+<h1 align="center">Hey there! I’m Naphat. 👋</h1>
 
 
 
